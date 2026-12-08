@@ -3,63 +3,63 @@
   "indices": {
     "nifty50": {
       "label": "Nifty 50",
-      "value": 25921.2,
-      "change": 222.3,
-      "changePct": 0.87
+      "value": 25935.35,
+      "change": 14.15,
+      "changePct": 0.05
     },
     "sensex": {
       "label": "Sensex",
-      "value": 84199.85,
-      "change": 402.91,
-      "changePct": 0.48
+      "value": 84539.02,
+      "change": 742.12,
+      "changePct": 0.89
     },
     "banknifty": {
       "label": "Bank Nifty",
-      "value": 64265.6,
-      "change": 146.85,
-      "changePct": 0.23
+      "value": 64155.65,
+      "change": -109.95,
+      "changePct": -0.17
     },
     "niftyit": {
       "label": "Nifty IT",
-      "value": 34443.95,
-      "change": 1520.05,
-      "changePct": 4.62
+      "value": 34655.9,
+      "change": 211.95,
+      "changePct": 0.62
     },
     "niftymidcap": {
       "label": "Nifty Midcap 100",
-      "value": 62394.95,
-      "change": 357.6,
-      "changePct": 0.58
+      "value": 62913.05,
+      "change": 518.1,
+      "changePct": 0.83
     },
     "niftyauto": {
       "label": "Nifty Auto",
-      "value": 28119.35,
-      "change": 165.25,
-      "changePct": 0.59
+      "value": 28404.8,
+      "change": 285.45,
+      "changePct": 1.02
     },
     "niftypharma": {
       "label": "Nifty Pharma",
-      "value": 30338.6,
-      "change": 498.05,
-      "changePct": 1.67
+      "value": 30304.95,
+      "change": -33.65,
+      "changePct": -0.11
     },
     "indiavix": {
       "label": "India VIX",
-      "value": 14.96,
-      "change": -0.1,
-      "changePct": -0.66
+      "value": 14.43,
+      "change": -0.53,
+      "changePct": -3.53
     },
     "niftyfmcg": {
       "label": "Nifty FMCG",
-      "value": 49623.45,
-      "change": 413.35,
-      "changePct": 0.84
+      "value": 49675.6,
+      "change": 52.15,
+      "changePct": 0.11
     },
     "niftyenergy": {
       "label": "Nifty Energy",
-      "value": 37127.95,
-      "change": 100,
-      "changePct": 0.27
+      "value": 37168,
+      "change": 40.05,
+      "changePct": 0.11
     }
   }
 }
