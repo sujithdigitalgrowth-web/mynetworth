@@ -1,65 +1,65 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "indices": {
     "nifty50": {
       "label": "Nifty 50",
-      "value": 25931.5,
-      "change": 9.7,
-      "changePct": 0.04
+      "value": 25900.6,
+      "change": -30.9,
+      "changePct": -0.12
     },
     "sensex": {
       "label": "Sensex",
-      "value": 84488.59,
-      "change": -116.61,
-      "changePct": -0.14
+      "value": 83961.16,
+      "change": -498.75,
+      "changePct": -0.59
     },
     "banknifty": {
       "label": "Bank Nifty",
-      "value": 64391.65,
-      "change": -161.25,
-      "changePct": -0.25
+      "value": 64081.75,
+      "change": -309.9,
+      "changePct": -0.48
     },
     "niftyit": {
       "label": "Nifty IT",
-      "value": 33937.5,
-      "change": -254.1,
-      "changePct": -0.74
+      "value": 33867.05,
+      "change": -70.45,
+      "changePct": -0.21
     },
     "niftymidcap": {
       "label": "Nifty Midcap 100",
-      "value": 62346.75,
-      "change": -14,
-      "changePct": -0.02
+      "value": 62353.2,
+      "change": 6.45,
+      "changePct": 0.01
     },
     "niftyauto": {
       "label": "Nifty Auto",
-      "value": 28675.75,
-      "change": -24.6,
-      "changePct": -0.09
+      "value": 28906.65,
+      "change": 230.9,
+      "changePct": 0.81
     },
     "niftypharma": {
       "label": "Nifty Pharma",
-      "value": 30623.25,
-      "change": 398.8,
-      "changePct": 1.32
+      "value": 30997.65,
+      "change": 374.4,
+      "changePct": 1.22
     },
     "indiavix": {
       "label": "India VIX",
-      "value": 14.97,
-      "change": 0.12,
-      "changePct": 0.83
+      "value": 14.25,
+      "change": -0.72,
+      "changePct": -4.83
     },
     "niftyfmcg": {
       "label": "Nifty FMCG",
-      "value": 48800.55,
-      "change": -349.7,
-      "changePct": -0.71
+      "value": 48576.3,
+      "change": -224.25,
+      "changePct": -0.46
     },
     "niftyenergy": {
       "label": "Nifty Energy",
-      "value": 36657,
-      "change": -45.1,
-      "changePct": -0.12
+      "value": 36348.45,
+      "change": -308.55,
+      "changePct": -0.84
     }
   }
 }
