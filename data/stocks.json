@@ -1,290 +1,290 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "stocks": {
     "ABBOTINDIA": {
-      "ltp": 26540,
-      "change": -220,
-      "changePct": -0.82
+      "ltp": 26925,
+      "change": 385,
+      "changePct": 1.45
     },
     "ADANIGREEN": {
-      "ltp": 1053.9,
-      "change": -40.8,
-      "changePct": -3.73
+      "ltp": 1054.5,
+      "change": 0.6,
+      "changePct": 0.06
     },
     "ADANIPOWER": {
-      "ltp": 186.78,
-      "change": -0.05,
-      "changePct": -0.03
+      "ltp": 189.26,
+      "change": 2.48,
+      "changePct": 1.33
     },
     "ALKEM": {
-      "ltp": 5268.5,
-      "change": -2,
-      "changePct": -0.04
+      "ltp": 5321,
+      "change": 52.5,
+      "changePct": 1
     },
     "ASHOKLEY": {
       "ltp": 142,
-      "change": -2.05,
-      "changePct": -1.42
-    },
-    "AUROPHARMA": {
-      "ltp": 1962.1,
-      "change": 22.9,
-      "changePct": 1.18
-    },
-    "AXISBANK": {
-      "ltp": 1395,
-      "change": 2.5,
-      "changePct": 0.18
-    },
-    "BANKBARODA": {
-      "ltp": 290.3,
-      "change": 1.35,
-      "changePct": 0.47
-    },
-    "BOSCHLTD": {
-      "ltp": 54735,
-      "change": -1865,
-      "changePct": -3.3
-    },
-    "BPCL": {
-      "ltp": 296.05,
-      "change": -0.95,
-      "changePct": -0.32
-    },
-    "BRITANNIA": {
-      "ltp": 4765,
-      "change": -72,
-      "changePct": -1.49
-    },
-    "CANBK": {
-      "ltp": 123.85,
-      "change": -0.32,
-      "changePct": -0.26
-    },
-    "CIPLA": {
-      "ltp": 1513.4,
-      "change": -12.2,
-      "changePct": -0.8
-    },
-    "COALINDIA": {
-      "ltp": 388.35,
-      "change": 1.45,
-      "changePct": 0.37
-    },
-    "COFORGE": {
-      "ltp": 2309.7,
-      "change": 0.7,
-      "changePct": 0.03
-    },
-    "COLPAL": {
-      "ltp": 1624,
-      "change": -61,
-      "changePct": -3.62
-    },
-    "DABUR": {
-      "ltp": 377.75,
-      "change": -9.5,
-      "changePct": -2.45
-    },
-    "DIVISLAB": {
-      "ltp": 12924,
-      "change": 324,
-      "changePct": 2.57
-    },
-    "DRREDDY": {
-      "ltp": 1321.2,
-      "change": -5.8,
-      "changePct": -0.44
-    },
-    "EICHERMOT": {
-      "ltp": 8362.5,
-      "change": -0.5,
-      "changePct": -0.01
-    },
-    "EMAMILTD": {
-      "ltp": 410,
-      "change": 1.4,
-      "changePct": 0.34
-    },
-    "FEDERALBNK": {
-      "ltp": 338,
-      "change": 1.2,
-      "changePct": 0.36
-    },
-    "GODREJCP": {
-      "ltp": 873.45,
-      "change": -2.55,
-      "changePct": -0.29
-    },
-    "HCLTECH": {
-      "ltp": 1443.1,
-      "change": -8.6,
-      "changePct": -0.59
-    },
-    "HDFCBANK": {
-      "ltp": 864.7,
-      "change": -3.75,
-      "changePct": -0.43
-    },
-    "HEROMOTOCO": {
-      "ltp": 5276.5,
-      "change": -37.5,
-      "changePct": -0.71
-    },
-    "HINDUNILVR": {
-      "ltp": 2152.5,
-      "change": -22.8,
-      "changePct": -1.05
-    },
-    "HYUNDAI": {
-      "ltp": 1833.3,
-      "change": -33.9,
-      "changePct": -1.82
-    },
-    "ICICIBANK": {
-      "ltp": 1620,
-      "change": -4.4,
-      "changePct": -0.27
-    },
-    "INDUSINDBK": {
-      "ltp": 990.85,
-      "change": -4.8,
-      "changePct": -0.48
-    },
-    "INFY": {
-      "ltp": 1118.1,
-      "change": 3.1,
-      "changePct": 0.28
-    },
-    "IOC": {
-      "ltp": 145.09,
-      "change": 1.09,
-      "changePct": 0.76
-    },
-    "IPCALAB": {
-      "ltp": 1825.9,
-      "change": 7.6,
-      "changePct": 0.42
-    },
-    "ITC": {
-      "ltp": 301.9,
-      "change": 0.9,
-      "changePct": 0.3
-    },
-    "KOTAKBANK": {
-      "ltp": 514.25,
-      "change": -7.75,
-      "changePct": -1.48
-    },
-    "LUPIN": {
-      "ltp": 2145,
-      "change": -23.7,
-      "changePct": -1.09
-    },
-    "MARICO": {
-      "ltp": 948.45,
-      "change": -1.55,
-      "changePct": -0.16
-    },
-    "MARUTI": {
-      "ltp": 13625,
-      "change": -14,
-      "changePct": -0.1
-    },
-    "MPHASIS": {
-      "ltp": 2383.1,
-      "change": -34.8,
-      "changePct": -1.44
-    },
-    "NESTLEIND": {
-      "ltp": 1310,
       "change": 0,
       "changePct": 0
     },
+    "AUROPHARMA": {
+      "ltp": 1938,
+      "change": -24.1,
+      "changePct": -1.23
+    },
+    "AXISBANK": {
+      "ltp": 1401.1,
+      "change": 6.1,
+      "changePct": 0.44
+    },
+    "BANKBARODA": {
+      "ltp": 294.7,
+      "change": 4.4,
+      "changePct": 1.52
+    },
+    "BOSCHLTD": {
+      "ltp": 3270,
+      "change": -51465,
+      "changePct": -94.03
+    },
+    "BPCL": {
+      "ltp": 293.55,
+      "change": -2.5,
+      "changePct": -0.84
+    },
+    "BRITANNIA": {
+      "ltp": 4745,
+      "change": -20,
+      "changePct": -0.42
+    },
+    "CANBK": {
+      "ltp": 124,
+      "change": 0.15,
+      "changePct": 0.12
+    },
+    "CIPLA": {
+      "ltp": 1564.5,
+      "change": 51.1,
+      "changePct": 3.38
+    },
+    "COALINDIA": {
+      "ltp": 382.4,
+      "change": -5.95,
+      "changePct": -1.53
+    },
+    "COFORGE": {
+      "ltp": 2288,
+      "change": -21.7,
+      "changePct": -0.94
+    },
+    "COLPAL": {
+      "ltp": 1615,
+      "change": -9,
+      "changePct": -0.55
+    },
+    "DABUR": {
+      "ltp": 386,
+      "change": 8.25,
+      "changePct": 2.18
+    },
+    "DIVISLAB": {
+      "ltp": 12887,
+      "change": -37,
+      "changePct": -0.29
+    },
+    "DRREDDY": {
+      "ltp": 1345,
+      "change": 23.8,
+      "changePct": 1.8
+    },
+    "EICHERMOT": {
+      "ltp": 8404,
+      "change": 41.5,
+      "changePct": 0.5
+    },
+    "EMAMILTD": {
+      "ltp": 408.05,
+      "change": -1.95,
+      "changePct": -0.48
+    },
+    "FEDERALBNK": {
+      "ltp": 341.5,
+      "change": 3.5,
+      "changePct": 1.04
+    },
+    "GODREJCP": {
+      "ltp": 870,
+      "change": -3.45,
+      "changePct": -0.39
+    },
+    "HCLTECH": {
+      "ltp": 1425,
+      "change": -18.1,
+      "changePct": -1.25
+    },
+    "HDFCBANK": {
+      "ltp": 865,
+      "change": 0.3,
+      "changePct": 0.03
+    },
+    "HEROMOTOCO": {
+      "ltp": 5250,
+      "change": -26.5,
+      "changePct": -0.5
+    },
+    "HINDUNILVR": {
+      "ltp": 2189,
+      "change": 36.5,
+      "changePct": 1.7
+    },
+    "HYUNDAI": {
+      "ltp": 1839.4,
+      "change": 6.1,
+      "changePct": 0.33
+    },
+    "ICICIBANK": {
+      "ltp": 1632.1,
+      "change": 12.1,
+      "changePct": 0.75
+    },
+    "INDUSINDBK": {
+      "ltp": 993.35,
+      "change": 2.5,
+      "changePct": 0.25
+    },
+    "INFY": {
+      "ltp": 1106,
+      "change": -12.1,
+      "changePct": -1.08
+    },
+    "IOC": {
+      "ltp": 146.14,
+      "change": 1.05,
+      "changePct": 0.72
+    },
+    "IPCALAB": {
+      "ltp": 1801,
+      "change": -24.9,
+      "changePct": -1.36
+    },
+    "ITC": {
+      "ltp": 303.9,
+      "change": 2,
+      "changePct": 0.66
+    },
+    "KOTAKBANK": {
+      "ltp": 510.6,
+      "change": -3.65,
+      "changePct": -0.71
+    },
+    "LUPIN": {
+      "ltp": 2153.3,
+      "change": 8.3,
+      "changePct": 0.39
+    },
+    "MARICO": {
+      "ltp": 961.15,
+      "change": 12.7,
+      "changePct": 1.34
+    },
+    "MARUTI": {
+      "ltp": 13450,
+      "change": -175,
+      "changePct": -1.28
+    },
+    "MPHASIS": {
+      "ltp": 2357.5,
+      "change": -25.6,
+      "changePct": -1.07
+    },
+    "NESTLEIND": {
+      "ltp": 1294.1,
+      "change": -15.9,
+      "changePct": -1.21
+    },
     "NTPC": {
-      "ltp": 317.9,
-      "change": -1.15,
-      "changePct": -0.36
+      "ltp": 319.4,
+      "change": 1.5,
+      "changePct": 0.47
     },
     "ONGC": {
-      "ltp": 217.04,
-      "change": 0.17,
-      "changePct": 0.08
+      "ltp": 217.89,
+      "change": 0.85,
+      "changePct": 0.39
     },
     "PERSISTENT": {
-      "ltp": 6325,
-      "change": -5,
-      "changePct": -0.08
+      "ltp": 6230,
+      "change": -95,
+      "changePct": -1.5
     },
     "PNB": {
-      "ltp": 141.73,
-      "change": 0.51,
-      "changePct": 0.36
+      "ltp": 142.62,
+      "change": 0.89,
+      "changePct": 0.63
     },
     "POWERGRID": {
-      "ltp": 268.45,
-      "change": 1.75,
-      "changePct": 0.66
+      "ltp": 268.2,
+      "change": -0.25,
+      "changePct": -0.09
     },
     "RELIANCE": {
       "ltp": 1235,
-      "change": -0.5,
-      "changePct": -0.04
+      "change": 0,
+      "changePct": 0
     },
     "SBIN": {
-      "ltp": 1086.2,
-      "change": 3.2,
-      "changePct": 0.3
+      "ltp": 1091.8,
+      "change": 5.6,
+      "changePct": 0.52
     },
     "SUNPHARMA": {
-      "ltp": 2150,
-      "change": -10,
-      "changePct": -0.46
+      "ltp": 2154,
+      "change": 4,
+      "changePct": 0.19
     },
     "TATACONSUM": {
-      "ltp": 1134.1,
-      "change": -20.8,
-      "changePct": -1.8
+      "ltp": 1159.7,
+      "change": 25.6,
+      "changePct": 2.26
     },
     "TATAPOWER": {
-      "ltp": 322.6,
-      "change": -1.8,
-      "changePct": -0.55
+      "ltp": 318.9,
+      "change": -3.7,
+      "changePct": -1.15
     },
     "TCS": {
-      "ltp": 2533,
-      "change": 19.3,
-      "changePct": 0.77
+      "ltp": 2500,
+      "change": -33,
+      "changePct": -1.3
     },
     "TECHM": {
-      "ltp": 950.75,
-      "change": -1.75,
-      "changePct": -0.18
+      "ltp": 924.1,
+      "change": -26.65,
+      "changePct": -2.8
     },
     "TORNTPHARM": {
-      "ltp": 5105,
-      "change": -19.5,
-      "changePct": -0.38
+      "ltp": 5142.5,
+      "change": 37.5,
+      "changePct": 0.73
     },
     "TVSMOTOR": {
-      "ltp": 4255,
-      "change": -3,
-      "changePct": -0.07
+      "ltp": 4282.5,
+      "change": 27.5,
+      "changePct": 0.65
     },
     "WIPRO": {
-      "ltp": 189.35,
-      "change": -0.25,
-      "changePct": -0.13
+      "ltp": 187.06,
+      "change": -2.29,
+      "changePct": -1.21
     },
     "BAJAJ-AUTO": {
-      "ltp": 10359,
-      "change": -21,
-      "changePct": -0.2
+      "ltp": 10350,
+      "change": -9,
+      "changePct": -0.09
     },
     "M&M": {
-      "ltp": 3478.2,
-      "change": -6.4,
-      "changePct": -0.18
+      "ltp": 3504.6,
+      "change": 26.4,
+      "changePct": 0.76
     }
   }
 }
