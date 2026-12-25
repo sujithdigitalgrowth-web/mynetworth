@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "indices": {
     "nifty50": {
       "label": "Nifty 50",
@@ -10,8 +10,8 @@
     "sensex": {
       "label": "Sensex",
       "value": 82141.19,
-      "change": -1136.61,
-      "changePct": -1.36
+      "change": -824.11,
+      "changePct": -0.99
     },
     "banknifty": {
       "label": "Bank Nifty",
